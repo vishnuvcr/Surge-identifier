@@ -1,35 +1,20 @@
 {
-  "asof_date": "2026-12-09",
-  "generated_at_ist": "2026-12-10T09:03:24.550954+05:30",
+  "asof_date": "2026-12-10",
+  "generated_at_ist": "2026-12-11T11:36:44.822407+05:30",
   "event_definition": "Next session intraday high >= +3% from next session open",
   "universe": "NSE CM EQ series with sufficient median turnover",
   "data_layers": [
     "NSE CM bhavcopy",
     "NSE F&O bhavcopy / positioning context"
   ],
-  "candidates": [
-    {
-      "symbol": "QUADFUTURE",
-      "last_close": 472.05,
-      "surge_probability": 0.9040984511375427,
-      "expected_move_proxy": 0.07483317445185887,
-      "atr_pct": 0.04157398580658826,
-      "relative_volume": 16.795069459025566,
-      "turnover_cr": 643.02962553,
-      "risk_flag": "normal",
-      "gap": -0.005937654626422484,
-      "pcr_deviation": 0.0,
-      "futures_oi_change_z": 0.0,
-      "futures_volume_rel20": 1.0
-    }
-  ],
+  "candidates": [],
   "model": {
     "type": "PyTorch MLP with LayerNorm/GELU/Dropout",
     "features": 32,
-    "threshold": 0.895,
-    "validation_precision": 0.5,
-    "validation_recall_sensitivity": 0.0014801110083256244,
-    "validation_specificity": 0.9996960659536881,
+    "threshold": 0.835,
+    "validation_precision": 0.6666666666666666,
+    "validation_recall_sensitivity": 0.0016617429837518464,
+    "validation_specificity": 0.9998291669039349,
     "validation_window_days": 60
   },
   "research_status": "signal-ranking research only; no guarantee of daily/monthly profitability"
