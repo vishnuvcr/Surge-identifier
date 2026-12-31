@@ -1,6 +1,6 @@
 {
-  "asof_date": "2026-12-30",
-  "generated_at_ist": "2026-12-31T01:23:41.630456+05:30",
+  "asof_date": "2026-12-31",
+  "generated_at_ist": "2027-01-01T01:40:38.383081+05:30",
   "event_definition": "Next session intraday high >= +3% from next session open",
   "universe": "NSE CM EQ series with sufficient median turnover",
   "data_layers": [
@@ -9,15 +9,15 @@
   ],
   "candidates": [
     {
-      "symbol": "ACEVECTOR",
-      "last_close": 14.83,
-      "surge_probability": 0.8151190876960754,
-      "expected_move_proxy": 0.11600038531933336,
-      "atr_pct": 0.06444465851074076,
-      "relative_volume": 1.4929236152961187,
-      "turnover_cr": 11.634677778,
+      "symbol": "JSLL",
+      "last_close": 261.75,
+      "surge_probability": 0.8788163661956787,
+      "expected_move_proxy": 0.12,
+      "atr_pct": 0.07339336880884158,
+      "relative_volume": 14.434878072009711,
+      "turnover_cr": 1010.63763765,
       "risk_flag": "normal",
-      "gap": 0.0019455252918287869,
+      "gap": 0.03252032520325199,
       "pcr_deviation": 0.0,
       "futures_oi_change_z": 0.0,
       "futures_volume_rel20": 1.0
@@ -26,10 +26,10 @@
   "model": {
     "type": "PyTorch MLP with LayerNorm/GELU/Dropout",
     "features": 32,
-    "threshold": 0.815,
-    "validation_precision": 0.582089552238806,
-    "validation_recall_sensitivity": 0.0037160552644116248,
-    "validation_specificity": 0.9994777386081733,
+    "threshold": 0.87,
+    "validation_precision": 0.6153846153846154,
+    "validation_recall_sensitivity": 0.0015155820782419248,
+    "validation_specificity": 0.9998130771243785,
     "validation_window_days": 60
   },
   "research_status": "signal-ranking research only; no guarantee of daily/monthly profitability"
