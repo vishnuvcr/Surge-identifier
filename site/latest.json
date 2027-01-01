@@ -1,35 +1,20 @@
 {
-  "asof_date": "2026-12-31",
-  "generated_at_ist": "2027-01-01T01:40:38.383081+05:30",
+  "asof_date": "2027-01-01",
+  "generated_at_ist": "2027-01-02T01:52:33.282656+05:30",
   "event_definition": "Next session intraday high >= +3% from next session open",
   "universe": "NSE CM EQ series with sufficient median turnover",
   "data_layers": [
     "NSE CM bhavcopy",
     "NSE F&O bhavcopy / positioning context"
   ],
-  "candidates": [
-    {
-      "symbol": "JSLL",
-      "last_close": 261.75,
-      "surge_probability": 0.8788163661956787,
-      "expected_move_proxy": 0.12,
-      "atr_pct": 0.07339336880884158,
-      "relative_volume": 14.434878072009711,
-      "turnover_cr": 1010.63763765,
-      "risk_flag": "normal",
-      "gap": 0.03252032520325199,
-      "pcr_deviation": 0.0,
-      "futures_oi_change_z": 0.0,
-      "futures_volume_rel20": 1.0
-    }
-  ],
+  "candidates": [],
   "model": {
     "type": "PyTorch MLP with LayerNorm/GELU/Dropout",
     "features": 32,
-    "threshold": 0.87,
-    "validation_precision": 0.6153846153846154,
-    "validation_recall_sensitivity": 0.0015155820782419248,
-    "validation_specificity": 0.9998130771243785,
+    "threshold": 0.8200000000000001,
+    "validation_precision": 0.6129032258064516,
+    "validation_recall_sensitivity": 0.0018109035455585209,
+    "validation_specificity": 0.9997756883563564,
     "validation_window_days": 60
   },
   "research_status": "signal-ranking research only; no guarantee of daily/monthly profitability"
